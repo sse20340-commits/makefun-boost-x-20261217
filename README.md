@@ -1,8 +1,8 @@
 # makefun-boost-x-20261217
 
-[![make.fun](https://img.shields.io/badge/make.fun-Boost%20X-7c3aed)](https://make.fun/bounty/boost-x-daily-20261217-2000)
-![rank](https://img.shields.io/badge/rank-pending-lightgrey)
-![reward](https://img.shields.io/badge/reward-pending-lightgrey)
+[![make.fun](https://make.fun/badge/boost-x-daily-20261217-2000.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000)
+![rank](https://make.fun/badge/boost-x-daily-20261217-2000/sse20340-commits/makefun-boost-x-20261217/rank.svg)
+![reward](https://make.fun/badge/boost-x-daily-20261217-2000/sse20340-commits/makefun-boost-x-20261217/reward.svg)
 
 Boost X entry for [make.fun](https://make.fun/bounty/boost-x-daily-20261217-2000) — four quote posts by [@lumingeva](https://x.com/lumingeva) boosting [@makefunai](https://x.com/makefunai)'s newest posts. Each original was liked before quoting, and each quote contains `make.fun`, `@makefunai`, and its play code.
 
